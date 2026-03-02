@@ -1,0 +1,16 @@
+.DS_Store
+.env
+
+# Runtime/cache/uploads
+writable/
+files/
+
+# Local archives/dumps
+*.zip
+crm_full_restore_*.sql
+*.sql.gz
+
+# Local helper scripts (keep project source clean on remote)
+local_*.sh
+local_*.php
+local_*.graphql
